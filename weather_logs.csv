@@ -1,0 +1,16 @@
+timestamp,city,forecast_date,temperature,temperature_min,temperature_max,condition,wind,humidity,pressure,visibility,dew_point,feels_like
+2026-05-17 05:20:26,caloocan city,2026-05-17,27,27,34,Partly Cloudy,7,89,1008,9,N/A,30
+2026-05-17 05:20:26,caloocan city,2026-05-18,27,27,33,Patchy rain nearby,7,89,1008,9,N/A,30
+2026-05-17 05:20:26,caloocan city,2026-05-19,27,27,34,Patchy rain nearby,7,89,1008,9,N/A,30
+2026-05-17 05:20:37,caloocan city,2026-05-17,27,27,34,Partly Cloudy,7,89,1008,9,N/A,30
+2026-05-17 05:20:37,caloocan city,2026-05-18,27,27,33,Patchy rain nearby,7,89,1008,9,N/A,30
+2026-05-17 05:20:37,caloocan city,2026-05-19,27,27,34,Patchy rain nearby,7,89,1008,9,N/A,30
+2026-05-17 05:20:49,caloocan city,2026-05-17,27,27,34,Partly Cloudy,7,89,1008,9,N/A,30
+2026-05-17 05:20:49,caloocan city,2026-05-18,27,27,33,Patchy rain nearby,7,89,1008,9,N/A,30
+2026-05-17 05:20:49,caloocan city,2026-05-19,27,27,34,Patchy rain nearby,7,89,1008,9,N/A,30
+2026-05-17 05:21:00,caloocan city,2026-05-17,27,27,34,Partly Cloudy,7,89,1008,9,N/A,30
+2026-05-17 05:21:00,caloocan city,2026-05-18,27,27,33,Patchy rain nearby,7,89,1008,9,N/A,30
+2026-05-17 05:21:00,caloocan city,2026-05-19,27,27,34,Patchy rain nearby,7,89,1008,9,N/A,30
+2026-05-17 05:21:11,caloocan city,2026-05-17,27,27,34,Partly Cloudy,7,89,1008,9,N/A,30
+2026-05-17 05:21:11,caloocan city,2026-05-18,27,27,33,Patchy rain nearby,7,89,1008,9,N/A,30
+2026-05-17 05:21:11,caloocan city,2026-05-19,27,27,34,Patchy rain nearby,7,89,1008,9,N/A,30

@@ -1,0 +1,47 @@
+[
+    {
+        "timestamp": "2026-05-17 05:15:37",
+        "city": "caloocan city",
+        "forecast_date": "2026-05-17",
+        "temperature": "27",
+        "temperature_min": "27",
+        "temperature_max": "34",
+        "condition": "Partly Cloudy",
+        "wind": "7",
+        "humidity": "89",
+        "pressure": "1008",
+        "visibility": "9",
+        "dew_point": "N/A",
+        "feels_like": "30"
+    },
+    {
+        "timestamp": "2026-05-17 05:15:37",
+        "city": "caloocan city",
+        "forecast_date": "2026-05-18",
+        "temperature": "27",
+        "temperature_min": "27",
+        "temperature_max": "33",
+        "condition": "Patchy rain nearby",
+        "wind": "7",
+        "humidity": "89",
+        "pressure": "1008",
+        "visibility": "9",
+        "dew_point": "N/A",
+        "feels_like": "30"
+    },
+    {
+        "timestamp": "2026-05-17 05:15:37",
+        "city": "caloocan city",
+        "forecast_date": "2026-05-19",
+        "temperature": "27",
+        "temperature_min": "27",
+        "temperature_max": "34",
+        "condition": "Patchy rain nearby",
+        "wind": "7",
+        "humidity": "89",
+        "pressure": "1008",
+        "visibility": "9",
+        "dew_point": "N/A",
+        "feels_like": "30"
+    }
+]
